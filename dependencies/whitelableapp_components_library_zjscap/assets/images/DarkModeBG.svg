@@ -1,0 +1,31 @@
+<svg width="375" height="812" viewBox="0 0 375 812" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="375" height="812" rx="24" fill="#030303"/>
+<rect width="375" height="812" rx="24" fill="url(#paint0_radial_18492_101786)"/>
+<rect width="375" height="812" rx="24" fill="url(#paint1_radial_18492_101786)" fill-opacity="0.6"/>
+<rect width="375" height="812" rx="24" fill="url(#paint2_radial_18492_101786)" fill-opacity="0.3"/>
+<rect width="375" height="812" rx="24" fill="url(#paint3_radial_18492_101786)" fill-opacity="0.1"/>
+<foreignObject x="-24" y="601" width="423" height="235"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(12px);clip-path:url(#bgblur_0_18492_101786_clip_path);height:100%;width:100%"></div></foreignObject><path data-figma-bg-blur-radius="24" d="M0 625H375V812H0V625Z" fill="url(#paint4_linear_18492_101786)"/>
+<defs>
+<clipPath id="bgblur_0_18492_101786_clip_path" transform="translate(24 -601)"><path d="M0 625H375V812H0V625Z"/>
+</clipPath><radialGradient id="paint0_radial_18492_101786" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(19.1231 102.197) rotate(90) scale(243.803 244.794)">
+<stop stop-color="#392923"/>
+<stop offset="1" stop-color="#392923" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_18492_101786" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(375 413.5) rotate(-159.057) scale(216.824 217.704)">
+<stop stop-color="#392923"/>
+<stop offset="1" stop-color="#392923" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint2_radial_18492_101786" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(233.209 -70.6087) rotate(90) scale(207.645 208.489)">
+<stop stop-color="#CF9D0A"/>
+<stop offset="1" stop-color="#CF9D0A" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint3_radial_18492_101786" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(7.99998 634) rotate(-66.3006) scale(398.071 399.688)">
+<stop stop-color="#CF9D0A"/>
+<stop offset="1" stop-color="#CF9D0A" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint4_linear_18492_101786" x1="169" y1="625" x2="195.61" y2="804.066" gradientUnits="userSpaceOnUse">
+<stop stop-color="#16100D" stop-opacity="0"/>
+<stop offset="1" stop-color="#16100D"/>
+</linearGradient>
+</defs>
+</svg>
